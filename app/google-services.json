@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "629972302259",
+    "project_id": "namma-yantra-ff503",
+    "storage_bucket": "namma-yantra-ff503.firebasestorage.app",
+    "firebase_url": "https://namma-yantra-ff503-default-rtdb.asia-southeast1.firebasedatabase.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629972302259:android:c105d77f82fc7d2ac9f3c6",
+        "android_client_info": {
+          "package_name": "com.example.nammayantra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQsl7X4QV43Zx_vwRsNuzEgxkiTCti3Cg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
